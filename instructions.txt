@@ -1,3 +1,0 @@
-1. Enter in terminal: ./rtsp-simple-server
-2. Turn on Video Transfer in the DJI Fly app -> ... -> Transmission -> Live Streaming Platforms -> RTMP -> RTMP Address: rtmp://192.168.100.107:1935/stream -> Resolution: 720p -> Start Livestream
-3. Open another terminal, activate the python virtual environment, then enter: python run.py
